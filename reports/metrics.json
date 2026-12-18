@@ -1,0 +1,77 @@
+{
+  "dataset": {
+    "source": "dados_processados\\DATASET_MASTER_XGBOOST.csv",
+    "clean_samples": 962,
+    "dropped_incomplete_rows": 67,
+    "class_balance": {
+      "no_fire_0": 463,
+      "wildfire_1": 499
+    },
+    "train_samples": 769,
+    "test_samples": 193
+  },
+  "cv_5fold": {
+    "accuracy": {
+      "mean": 0.8015,
+      "std": 0.0291
+    },
+    "precision": {
+      "mean": 0.8265,
+      "std": 0.0315
+    },
+    "recall": {
+      "mean": 0.7816,
+      "std": 0.0275
+    },
+    "f1": {
+      "mean": 0.8034,
+      "std": 0.0283
+    },
+    "roc_auc": {
+      "mean": 0.8764,
+      "std": 0.0265
+    },
+    "average_precision": {
+      "mean": 0.9018,
+      "std": 0.0172
+    }
+  },
+  "holdout_test": {
+    "roc_auc": 0.8862,
+    "pr_auc": 0.9123,
+    "brier_score": 0.1357,
+    "threshold_0_50": {
+      "threshold": 0.5,
+      "accuracy": 0.8083,
+      "precision": 0.8387,
+      "recall": 0.78,
+      "f1": 0.8083,
+      "confusion_matrix": {
+        "tn": 78,
+        "fp": 15,
+        "fn": 22,
+        "tp": 78
+      }
+    },
+    "threshold_0_35": {
+      "threshold": 0.35,
+      "accuracy": 0.7876,
+      "precision": 0.7565,
+      "recall": 0.87,
+      "f1": 0.8093,
+      "confusion_matrix": {
+        "tn": 65,
+        "fp": 28,
+        "fn": 13,
+        "tp": 87
+      }
+    }
+  },
+  "feature_importance": {
+    "Vento_Velocidade": 0.413,
+    "Temp_Celsius": 0.2156,
+    "Elevacao": 0.135,
+    "NDVI": 0.1273,
+    "Inclinacao": 0.1092
+  }
+}
